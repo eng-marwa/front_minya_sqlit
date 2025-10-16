@@ -15,6 +15,12 @@ class AppTextStyles {
     fontSize: 14,
     fontWeight: FontWeight.w500,
   );
+
+  static const TextStyle grey49Color14Medium = TextStyle(
+    color: AppColors.grey49Color,
+    fontSize: 14,
+    fontWeight: FontWeight.w500,
+  );
   static const TextStyle white16Color18SemiBold = TextStyle(
     color: AppColors.whiteColor,
     fontSize: 18,
@@ -31,5 +37,11 @@ class AppTextStyles {
     color: AppColors.grey49Color,
     fontSize: 16,
     fontWeight: FontWeight.bold,
+  );
+
+  static const TextStyle purple9CColor16SemiBold = TextStyle(
+    color: AppColors.purple9CColor,
+    fontSize: 16,
+    fontWeight: FontWeight.w600,
   );
 }
